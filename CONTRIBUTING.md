@@ -4,6 +4,6 @@ Use Node 24, install with npm ci and run the checks in the README. Keep syntheti
 
 ## Publishing
 
-The active Pages source is the root of gh-pages. Push tested source to main, then run ./publish.sh from a clean checkout with repository write access and Chromium installed. The script runs verification, clones only the dedicated publication branch, copies the static build and examples, and pushes a normal commit. GitHub's built-in Pages workflow deploys this branch. Run the remote Playwright command in the README after deployment.
+GitHub Pages uses GitHub Actions. A push to main runs verification, builds the demo and packages the semantic downloads and offline ZIP. The deploy job publishes the verified artifact through the github-pages environment. Pull requests run verification only. To redeploy main, select Verify and publish under Actions and choose Run workflow.
 
-The repository workflow checks pull requests and main, and uploads a Pages artifact. For a future switch to direct Actions deployments, configure the Pages source as GitHub Actions, authorise main in the Pages environment and then set the PAGES_VIA_ACTIONS repository variable to true. Use one publication mode at a time.
+For local packaging, run bash publish.sh after npm run build and npm run e2e. The script requires zip and unzip. After deployment, compare revision.txt at the site root with the main commit SHA and run the remote Playwright command in the README.

@@ -17,12 +17,14 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm run build
       - run: npm run e2e
+      - run: bash publish.sh
+      - run: echo "$GITHUB_SHA" > dist/revision.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
   deploy:
     needs: verify
-    if: vars.PAGES_VIA_ACTIONS == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     permissions:
       pages: write
       id-token: write
