@@ -1,0 +1,11 @@
+services:
+  api:
+    image: node:24
+    working_dir: /app
+    command: sh -c 'npm ci && npm run api'
+    ports: ['127.0.0.1:3000:3000']
+    environment:
+      HOST: 0.0.0.0
+    volumes:
+      - .:/app
+      - /app/node_modules

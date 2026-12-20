@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "tsx --test test.ts",
+    "test": "node --test test.ts",
     "build": "tsc --noEmit && vite build",
     "dev": "vite",
-    "api": "tsx api.ts",
+    "api": "node api.ts",
     "e2e": "playwright test"
   },
   "keywords": [],
