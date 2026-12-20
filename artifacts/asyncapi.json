@@ -1,0 +1,529 @@
+{
+  "asyncapi": "3.0.0",
+  "info": {
+    "title": "Service events",
+    "version": "1.0.0"
+  },
+  "channels": {
+    "EmploymentEstablished": {
+      "address": "EmploymentEstablished",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "EmploymentEstablished"
+              }
+            }
+          }
+        }
+      }
+    },
+    "WorkAssignmentEstablished": {
+      "address": "WorkAssignmentEstablished",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "WorkAssignmentEstablished"
+              }
+            }
+          }
+        }
+      }
+    },
+    "WorkAssignmentPeriodChanged": {
+      "address": "WorkAssignmentPeriodChanged",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "WorkAssignmentPeriodChanged"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ResidenceChanged": {
+      "address": "ResidenceChanged",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "ResidenceChanged"
+              }
+            }
+          }
+        }
+      }
+    },
+    "LegalEntityRegistered": {
+      "address": "LegalEntityRegistered",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "LegalEntityRegistered"
+              }
+            }
+          }
+        }
+      }
+    },
+    "BoardMembershipChanged": {
+      "address": "BoardMembershipChanged",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "BoardMembershipChanged"
+              }
+            }
+          }
+        }
+      }
+    },
+    "RepresentationRightChanged": {
+      "address": "RepresentationRightChanged",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "RepresentationRightChanged"
+              }
+            }
+          }
+        }
+      }
+    },
+    "TaxComplianceStatusChanged": {
+      "address": "TaxComplianceStatusChanged",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "TaxComplianceStatusChanged"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ContributionStatusChanged": {
+      "address": "ContributionStatusChanged",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "ContributionStatusChanged"
+              }
+            }
+          }
+        }
+      }
+    },
+    "InsuranceCoverageChanged": {
+      "address": "InsuranceCoverageChanged",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "InsuranceCoverageChanged"
+              }
+            }
+          }
+        }
+      }
+    },
+    "CertificateExpiring": {
+      "address": "CertificateExpiring",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "CertificateExpiring"
+              }
+            }
+          }
+        }
+      }
+    },
+    "EligibilityChanged": {
+      "address": "EligibilityChanged",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "EligibilityChanged"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ProcurementOpportunityPublished": {
+      "address": "ProcurementOpportunityPublished",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "ProcurementOpportunityPublished"
+              }
+            }
+          }
+        }
+      }
+    },
+    "EmploymentTerminated": {
+      "address": "EmploymentTerminated",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "EmploymentTerminated"
+              }
+            }
+          }
+        }
+      }
+    },
+    "CertificateRevoked": {
+      "address": "CertificateRevoked",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "CertificateRevoked"
+              }
+            }
+          }
+        }
+      }
+    },
+    "MandateRevoked": {
+      "address": "MandateRevoked",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "MandateRevoked"
+              }
+            }
+          }
+        }
+      }
+    },
+    "DeadlineReached": {
+      "address": "DeadlineReached",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "DeadlineReached"
+              }
+            }
+          }
+        }
+      }
+    },
+    "OutcomeIssued": {
+      "address": "OutcomeIssued",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "OutcomeIssued"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Correction": {
+      "address": "Correction",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "Correction"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Review": {
+      "address": "Review",
+      "messages": {
+        "change": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "revision"
+                ],
+                "properties": {
+                  "revision": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "type": {
+                "const": "Review"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

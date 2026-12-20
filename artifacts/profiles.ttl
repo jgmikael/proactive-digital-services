@@ -1,0 +1,24 @@
+@prefix p: <https://jgmikael.github.io/proactive-digital-services/vocab#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+p:employedShape a sh:NodeShape ; sh:targetSubjectsOf p:employed ; sh:property [ sh:path p:employed ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+p:countryShape a sh:NodeShape ; sh:targetSubjectsOf p:country ; sh:property [ sh:path p:country ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+p:daysShape a sh:NodeShape ; sh:targetSubjectsOf p:days ; sh:property [ sh:path p:days ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] .
+p:residenceShape a sh:NodeShape ; sh:targetSubjectsOf p:residence ; sh:property [ sh:path p:residence ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+p:addressShape a sh:NodeShape ; sh:targetSubjectsOf p:address ; sh:property [ sh:path p:address ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+p:childrenShape a sh:NodeShape ; sh:targetSubjectsOf p:children ; sh:property [ sh:path p:children ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+p:abroadShape a sh:NodeShape ; sh:targetSubjectsOf p:abroad ; sh:property [ sh:path p:abroad ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+p:registeredShape a sh:NodeShape ; sh:targetSubjectsOf p:registered ; sh:property [ sh:path p:registered ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+p:boardShape a sh:NodeShape ; sh:targetSubjectsOf p:board ; sh:property [ sh:path p:board ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] .
+p:rightsShape a sh:NodeShape ; sh:targetSubjectsOf p:rights ; sh:property [ sh:path p:rights ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+p:taxShape a sh:NodeShape ; sh:targetSubjectsOf p:tax ; sh:property [ sh:path p:tax ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+p:contributionsShape a sh:NodeShape ; sh:targetSubjectsOf p:contributions ; sh:property [ sh:path p:contributions ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+p:coveredShape a sh:NodeShape ; sh:targetSubjectsOf p:covered ; sh:property [ sh:path p:covered ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+p:certificateShape a sh:NodeShape ; sh:targetSubjectsOf p:certificate ; sh:property [ sh:path p:certificate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] .
+p:clearShape a sh:NodeShape ; sh:targetSubjectsOf p:clear ; sh:property [ sh:path p:clear ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+p:tenderShape a sh:NodeShape ; sh:targetSubjectsOf p:tender ; sh:property [ sh:path p:tender ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+p:Grant a sh:NodeShape ; sh:targetSubjectsOf p:principal ; sh:property [ sh:path p:agent ; sh:minCount 1 ] .
+p:Outcome a sh:NodeShape ; sh:targetSubjectsOf p:result ; sh:property [ sh:path p:reference ; sh:minCount 1 ] .

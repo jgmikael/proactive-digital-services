@@ -1,0 +1,12 @@
+{
+  "specversion": "1.0",
+  "type": "EmploymentEstablished",
+  "id": "urn:uuid:22027917-afd2-4a0f-a13b-cc0b92d7a809",
+  "source": "urn:demo:Employer%20HR",
+  "subject": "urn:demo:Northstar%20Oy",
+  "time": "2026-01-01T00:00:00.000Z",
+  "correlationid": "urn:uuid:e2773fcb-f81c-4a24-b614-b31f402edf8c",
+  "data": {
+    "revision": 1
+  }
+}

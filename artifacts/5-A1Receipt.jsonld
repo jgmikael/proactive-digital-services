@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    {
+      "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#"
+    }
+  ],
+  "id": "urn:uuid:f52be506-783e-4729-af52-6ebc95005887",
+  "type": [
+    "VerifiableCredential",
+    "A1Receipt"
+  ],
+  "issuer": "urn:demo:Social%20Security%20Institution",
+  "validFrom": "2026-01-01T00:00:00.000Z",
+  "validUntil": "2026-04-01T00:00:00.000Z",
+  "credentialSubject": {
+    "id": "urn:demo:Northstar%20Oy",
+    "result": "Accepted",
+    "reference": "urn:uuid:22027917-afd2-4a0f-a13b-cc0b92d7a809",
+    "service": "A1",
+    "coveredDays": 90,
+    "workCountry": "NO"
+  }
+}

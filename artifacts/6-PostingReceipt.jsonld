@@ -1,0 +1,22 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    {
+      "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#"
+    }
+  ],
+  "id": "urn:uuid:87082ca0-29b3-4ebb-b1c3-bc6cc6c76215",
+  "type": [
+    "VerifiableCredential",
+    "PostingReceipt"
+  ],
+  "issuer": "urn:demo:Labour%20authority",
+  "validFrom": "2026-01-01T00:00:00.000Z",
+  "validUntil": "2027-01-01T00:00:00.000Z",
+  "credentialSubject": {
+    "id": "urn:demo:Northstar%20Oy",
+    "result": "Accepted",
+    "reference": "urn:uuid:22027917-afd2-4a0f-a13b-cc0b92d7a809",
+    "service": "Posting"
+  }
+}

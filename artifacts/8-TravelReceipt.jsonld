@@ -1,0 +1,22 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    {
+      "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#"
+    }
+  ],
+  "id": "urn:uuid:351acb7b-5d01-4b21-b2d0-290153af596d",
+  "type": [
+    "VerifiableCredential",
+    "TravelReceipt"
+  ],
+  "issuer": "urn:demo:Insurance%20Company",
+  "validFrom": "2026-01-01T00:00:00.000Z",
+  "validUntil": "2027-01-01T00:00:00.000Z",
+  "credentialSubject": {
+    "id": "urn:demo:Northstar%20Oy",
+    "result": "Accepted",
+    "reference": "urn:uuid:22027917-afd2-4a0f-a13b-cc0b92d7a809",
+    "service": "Travel"
+  }
+}
