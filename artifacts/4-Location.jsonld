@@ -5,7 +5,7 @@
       "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#"
     }
   ],
-  "id": "urn:uuid:f4f42349-40fb-4a0b-b38a-ecaca2e7ec00",
+  "id": "urn:uuid:19dc7eda-18b3-49cf-b5f5-4705cba3520b",
   "type": [
     "VerifiableCredential",
     "Location"

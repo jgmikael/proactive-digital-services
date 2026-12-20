@@ -5,7 +5,7 @@
       "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#"
     }
   ],
-  "id": "urn:uuid:651e106d-32af-4413-b7c0-85327747708b",
+  "id": "urn:uuid:f52be506-783e-4729-af52-6ebc95005887",
   "type": [
     "VerifiableCredential",
     "A1Receipt"
@@ -16,6 +16,9 @@
   "credentialSubject": {
     "id": "urn:demo:Northstar%20Oy",
     "result": "Accepted",
-    "reference": "urn:uuid:0dfec45a-3825-45e9-956b-ff90ffb76a9c"
+    "reference": "urn:uuid:22027917-afd2-4a0f-a13b-cc0b92d7a809",
+    "service": "A1",
+    "coveredDays": 90,
+    "workCountry": "NO"
   }
 }

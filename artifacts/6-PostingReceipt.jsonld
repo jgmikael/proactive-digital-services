@@ -5,7 +5,7 @@
       "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#"
     }
   ],
-  "id": "urn:uuid:f287ab5c-5978-438b-b287-772dcfd84d68",
+  "id": "urn:uuid:87082ca0-29b3-4ebb-b1c3-bc6cc6c76215",
   "type": [
     "VerifiableCredential",
     "PostingReceipt"
@@ -16,6 +16,7 @@
   "credentialSubject": {
     "id": "urn:demo:Northstar%20Oy",
     "result": "Accepted",
-    "reference": "urn:uuid:0dfec45a-3825-45e9-956b-ff90ffb76a9c"
+    "reference": "urn:uuid:22027917-afd2-4a0f-a13b-cc0b92d7a809",
+    "service": "Posting"
   }
 }

@@ -4,11 +4,13 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node --test test.ts",
+    "test": "node test.ts",
     "build": "tsc --noEmit && vite build",
     "dev": "vite",
     "api": "node api.ts",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "generate": "node generate.ts",
+    "check": "prettier --check \"*.ts\" \"*.tsx\" \"core/*.ts\" style.css"
   },
   "keywords": [],
   "author": "",
@@ -30,6 +32,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.1",
     "@types/jsonld": "^1.5.15",
     "@types/n3": "^1.26.6",
@@ -37,7 +40,6 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "prettier": "^3.10.3",
-    "tsx": "^4.23.16",
     "typescript": "^7.1.2"
   }
 }

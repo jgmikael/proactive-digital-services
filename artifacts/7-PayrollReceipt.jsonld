@@ -5,7 +5,7 @@
       "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#"
     }
   ],
-  "id": "urn:uuid:1ef7bd29-0e8b-41d0-93a2-d82a5842d4d7",
+  "id": "urn:uuid:d651dc35-e17a-45bc-a179-4a590f890bec",
   "type": [
     "VerifiableCredential",
     "PayrollReceipt"
@@ -16,6 +16,7 @@
   "credentialSubject": {
     "id": "urn:demo:Northstar%20Oy",
     "result": "Accepted",
-    "reference": "urn:uuid:0dfec45a-3825-45e9-956b-ff90ffb76a9c"
+    "reference": "urn:uuid:22027917-afd2-4a0f-a13b-cc0b92d7a809",
+    "service": "Payroll"
   }
 }
