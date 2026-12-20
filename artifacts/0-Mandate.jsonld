@@ -1,0 +1,77 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    {
+      "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#"
+    }
+  ],
+  "id": "urn:uuid:a0f4aa70-1559-41d3-b691-07529d1efa6e",
+  "type": [
+    "VerifiableCredential",
+    "Mandate"
+  ],
+  "issuer": "urn:demo:Wallet",
+  "validFrom": "2026-01-01T00:00:00.000Z",
+  "validUntil": "2028-01-01T00:00:00.000Z",
+  "credentialSubject": {
+    "id": "urn:demo:Northstar%20Oy",
+    "principal": "urn:demo:Northstar%20Oy",
+    "agent": "urn:demo:Sisu",
+    "purpose": "Cross-border employment",
+    "scope": [
+      "A1",
+      "Posting",
+      "Payroll",
+      "Travel",
+      "Close"
+    ],
+    "categories": [
+      "Public",
+      "Private"
+    ],
+    "actions": [
+      "read",
+      "prepare",
+      "present",
+      "submit"
+    ],
+    "prohibited": [
+      "delegate"
+    ],
+    "subscriptions": [
+      "EmploymentEstablished",
+      "WorkAssignmentEstablished",
+      "WorkAssignmentPeriodChanged",
+      "ResidenceChanged",
+      "LegalEntityRegistered",
+      "BoardMembershipChanged",
+      "RepresentationRightChanged",
+      "TaxComplianceStatusChanged",
+      "ContributionStatusChanged",
+      "InsuranceCoverageChanged",
+      "CertificateExpiring",
+      "EligibilityChanged",
+      "ProcurementOpportunityPublished",
+      "EmploymentTerminated",
+      "CertificateRevoked",
+      "MandateRevoked",
+      "DeadlineReached",
+      "OutcomeIssued",
+      "Correction",
+      "Review"
+    ],
+    "limit": 500,
+    "approval": false,
+    "from": 0,
+    "until": 730,
+    "countries": [
+      "FI",
+      "SE",
+      "NO",
+      "DK",
+      "IS"
+    ],
+    "delegate": false,
+    "revoked": false
+  }
+}

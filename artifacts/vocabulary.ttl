@@ -1,0 +1,83 @@
+@prefix p: <https://jgmikael.github.io/proactive-digital-services/vocab#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+p:Person a owl:Class .
+p:LegalEntity a owl:Class .
+p:EconomicOperator a owl:Class .
+p:Address a owl:Class .
+p:Location a owl:Class .
+p:Employment a owl:Class .
+p:WorkAssignment a owl:Class .
+p:Membership a owl:Class .
+p:RepresentationRule a owl:Class .
+p:Mandate a owl:Class .
+p:BusinessEvent a owl:Class .
+p:DigitalService a owl:Class .
+p:ServiceRequirement a owl:Class .
+p:ServiceOutcome a owl:Class .
+p:EmploymentEstablished a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:WorkAssignmentEstablished a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:WorkAssignmentPeriodChanged a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:ResidenceChanged a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:LegalEntityRegistered a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:BoardMembershipChanged a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:RepresentationRightChanged a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:TaxComplianceStatusChanged a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:ContributionStatusChanged a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:InsuranceCoverageChanged a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:CertificateExpiring a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:EligibilityChanged a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:ProcurementOpportunityPublished a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:EmploymentTerminated a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:CertificateRevoked a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:MandateRevoked a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:DeadlineReached a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:OutcomeIssued a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:Correction a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:Review a owl:Class ; rdfs:subClassOf p:BusinessEvent .
+p:hasEventType a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:hasAffectedEntity a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:hasAffectedProperty a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:hasPreviousState a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:hasResultingState a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:hasEventSource a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:hasEffectiveDate a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:hasRecordingTime a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:hasRelatedCredential a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:hasCausalEvent a owl:AnnotationProperty ; rdfs:domain p:BusinessEvent .
+p:employed a owl:DatatypeProperty ; rdfs:domain p:Employment .
+p:country a owl:DatatypeProperty ; rdfs:domain p:WorkAssignment .
+p:days a owl:DatatypeProperty ; rdfs:domain p:WorkAssignment .
+p:residence a owl:DatatypeProperty ; rdfs:domain p:Location .
+p:address a owl:DatatypeProperty ; rdfs:domain p:Address .
+p:children a owl:DatatypeProperty ; rdfs:domain p:Person .
+p:abroad a owl:DatatypeProperty ; rdfs:domain p:Location .
+p:registered a owl:DatatypeProperty ; rdfs:domain p:LegalEntity .
+p:board a owl:DatatypeProperty ; rdfs:domain p:Membership .
+p:rights a owl:DatatypeProperty ; rdfs:domain p:RepresentationRule .
+p:tax a owl:DatatypeProperty ; rdfs:domain p:EconomicOperator .
+p:contributions a owl:DatatypeProperty ; rdfs:domain p:EconomicOperator .
+p:covered a owl:DatatypeProperty ; rdfs:domain p:EconomicOperator .
+p:certificate a owl:DatatypeProperty ; rdfs:domain p:EconomicOperator .
+p:clear a owl:DatatypeProperty ; rdfs:domain p:EconomicOperator .
+p:tender a owl:DatatypeProperty ; rdfs:domain p:DigitalService .
+p:requires a owl:ObjectProperty ; rdfs:domain p:DigitalService ; rdfs:range p:ServiceRequirement .
+p:A1Receipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:PostingReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:PayrollReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:TravelReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:CloseReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:MunicipalReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:TaxReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:PowerReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:SchoolReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:MoveReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:MailReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:HomeReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:AuthorityReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:RenewReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:ReadyReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .
+p:BidReceipt a owl:Class ; rdfs:subClassOf p:ServiceOutcome .

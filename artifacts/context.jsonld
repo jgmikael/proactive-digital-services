@@ -1,0 +1,7 @@
+{
+  "@context": {
+    "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#",
+    "id": "@id",
+    "type": "@type"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    {
+      "@vocab": "https://jgmikael.github.io/proactive-digital-services/vocab#"
+    }
+  ],
+  "id": "urn:uuid:cd06278b-3d4b-40e3-b277-8b0790c98d86",
+  "type": [
+    "VerifiableCredential",
+    "Employment"
+  ],
+  "issuer": "urn:demo:Employer%20HR",
+  "validFrom": "2026-01-01T00:00:00.000Z",
+  "validUntil": "2027-01-01T00:00:00.000Z",
+  "credentialSubject": {
+    "id": "urn:demo:Elli%20Demo",
+    "employed": true
+  }
+}

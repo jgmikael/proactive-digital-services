@@ -1,0 +1,36 @@
+@prefix p: <https://jgmikael.github.io/proactive-digital-services/vocab#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+p:termPerson a skos:Concept ; skos:prefLabel "Person"@en ; skos:definition "Individual who can hold a personal wallet"@en .
+p:termLegalEntity a skos:Concept ; skos:prefLabel "LegalEntity"@en ; skos:definition "Registered organisation with a distinct identity"@en .
+p:termEconomicOperator a skos:Concept ; skos:prefLabel "EconomicOperator"@en ; skos:definition "Organisation participating in a tender"@en .
+p:termAddress a skos:Concept ; skos:prefLabel "Address"@en ; skos:definition "Registered place of residence"@en .
+p:termLocation a skos:Concept ; skos:prefLabel "Location"@en ; skos:definition "Jurisdiction or physical place"@en .
+p:termEmployment a skos:Concept ; skos:prefLabel "Employment"@en ; skos:definition "Relationship between employee and employer"@en .
+p:termWorkAssignment a skos:Concept ; skos:prefLabel "WorkAssignment"@en ; skos:definition "Time bounded work at a destination"@en .
+p:termMembership a skos:Concept ; skos:prefLabel "Membership"@en ; skos:definition "Role held within an organisation"@en .
+p:termRepresentationRule a skos:Concept ; skos:prefLabel "RepresentationRule"@en ; skos:definition "Condition for acting for another party"@en .
+p:termMandate a skos:Concept ; skos:prefLabel "Mandate"@en ; skos:definition "Authority granted by a principal to an agent"@en .
+p:termBusinessEvent a skos:Concept ; skos:prefLabel "BusinessEvent"@en ; skos:definition "Notification that a recorded state changed"@en .
+p:termDigitalService a skos:Concept ; skos:prefLabel "DigitalService"@en ; skos:definition "Discoverable transaction offered by a provider"@en .
+p:termServiceRequirement a skos:Concept ; skos:prefLabel "ServiceRequirement"@en ; skos:definition "Evidence or condition required by a service"@en .
+p:termServiceOutcome a skos:Concept ; skos:prefLabel "ServiceOutcome"@en ; skos:definition "Recorded result of a transaction"@en .
+p:termemployed a skos:Concept ; skos:prefLabel "employed"@en ; skos:definition "Active Finnish employment"@en .
+p:termcountry a skos:Concept ; skos:prefLabel "country"@en ; skos:definition "Country where the employee performs work"@en .
+p:termdays a skos:Concept ; skos:prefLabel "days"@en ; skos:definition "Duration of the assignment in days"@en .
+p:termresidence a skos:Concept ; skos:prefLabel "residence"@en ; skos:definition "Employee country of residence"@en .
+p:termaddress a skos:Concept ; skos:prefLabel "address"@en ; skos:definition "New registered home address"@en .
+p:termchildren a skos:Concept ; skos:prefLabel "children"@en ; skos:definition "School-age children in the household"@en .
+p:termabroad a skos:Concept ; skos:prefLabel "abroad"@en ; skos:definition "Move across a national border"@en .
+p:termregistered a skos:Concept ; skos:prefLabel "registered"@en ; skos:definition "Company is registered"@en .
+p:termboard a skos:Concept ; skos:prefLabel "board"@en ; skos:definition "Current board revision"@en .
+p:termrights a skos:Concept ; skos:prefLabel "rights"@en ; skos:definition "Right to represent the organisation"@en .
+p:termtax a skos:Concept ; skos:prefLabel "tax"@en ; skos:definition "Tax compliance confirmed"@en .
+p:termcontributions a skos:Concept ; skos:prefLabel "contributions"@en ; skos:definition "Social contributions current"@en .
+p:termcovered a skos:Concept ; skos:prefLabel "covered"@en ; skos:definition "Adequate insurance coverage"@en .
+p:termcertificate a skos:Concept ; skos:prefLabel "certificate"@en ; skos:definition "Day through which quality certification is valid"@en .
+p:termclear a skos:Concept ; skos:prefLabel "clear"@en ; skos:definition "Exclusion check passed, details withheld"@en .
+p:termtender a skos:Concept ; skos:prefLabel "tender"@en ; skos:definition "Open tender reference"@en .

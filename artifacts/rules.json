@@ -1,0 +1,157 @@
+[
+  {
+    "id": "A1",
+    "when": {
+      "employed": true,
+      "country": "!=FI"
+    },
+    "depends": [],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Posting",
+    "when": {
+      "employed": true,
+      "country": "!=FI"
+    },
+    "depends": [
+      "A1"
+    ],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Payroll",
+    "when": {
+      "employed": true
+    },
+    "depends": [],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Travel",
+    "when": {
+      "employed": true
+    },
+    "depends": [],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Close",
+    "when": {
+      "employed": false
+    },
+    "depends": [],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Municipal",
+    "when": {},
+    "depends": [],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Tax",
+    "when": {},
+    "depends": [
+      "Municipal"
+    ],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Power",
+    "when": {
+      "abroad": false
+    },
+    "depends": [],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "School",
+    "when": {
+      "children": true
+    },
+    "depends": [
+      "Municipal"
+    ],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Move",
+    "when": {
+      "abroad": true
+    },
+    "depends": [],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Mail",
+    "when": {},
+    "depends": [],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Home",
+    "when": {},
+    "depends": [],
+    "approval": true,
+    "fee": 132
+  },
+  {
+    "id": "Authority",
+    "when": {
+      "registered": true,
+      "rights": true
+    },
+    "depends": [],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Renew",
+    "when": {
+      "certificate": "due"
+    },
+    "depends": [],
+    "approval": false,
+    "fee": 50
+  },
+  {
+    "id": "Ready",
+    "when": {
+      "registered": true,
+      "rights": true,
+      "tax": true,
+      "contributions": true,
+      "covered": true,
+      "certificate": "valid",
+      "clear": true
+    },
+    "depends": [
+      "Authority"
+    ],
+    "approval": false,
+    "fee": 0
+  },
+  {
+    "id": "Bid",
+    "when": {
+      "tender": "present"
+    },
+    "depends": [
+      "Ready"
+    ],
+    "approval": true,
+    "fee": 0
+  }
+]

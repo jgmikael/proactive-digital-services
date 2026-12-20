@@ -1,0 +1,43 @@
+{
+  "name": "proactive-digital-services",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsx --test test.ts",
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "api": "tsx api.ts",
+    "e2e": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@fastify/swagger": "^9.10.0",
+    "@noble/curves": "^2.5.1",
+    "fastify": "^5.12.10",
+    "idb-keyval": "^6.3.0",
+    "jsonld": "^9.0.0",
+    "lucide-react": "^1.94.0",
+    "n3": "^2.13.12",
+    "rdf-validate-shacl": "^0.7.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.4",
+    "vite-plugin-singlefile": "^2.3.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/jsonld": "^1.5.15",
+    "@types/n3": "^1.26.6",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

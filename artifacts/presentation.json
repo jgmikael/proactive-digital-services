@@ -1,0 +1,16 @@
+{
+  "ids": [
+    "urn:uuid:cd06278b-3d4b-40e3-b277-8b0790c98d86",
+    "urn:uuid:334ced0c-5038-43ec-a827-1dc9b54cca16",
+    "urn:uuid:236943a5-fc2c-4a67-a98c-e0e83340d742",
+    "urn:uuid:f4f42349-40fb-4a0b-b38a-ecaca2e7ec00"
+  ],
+  "claims": {
+    "employed": true,
+    "country": "NO",
+    "days": 90,
+    "residence": "SE"
+  },
+  "deps": [],
+  "verified": true
+}
