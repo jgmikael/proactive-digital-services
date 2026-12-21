@@ -2,6 +2,10 @@
 
 [Open the interactive demonstration](https://jgmikael.github.io/proactive-digital-services/) · [White paper](docs/white-paper.md) · [Architecture](docs/architecture.md) · [Standalone download](https://github.com/jgmikael/proactive-digital-services/releases/latest)
 
+**Finland** · [Employment, unemployment and return to work](https://jgmikael.github.io/proactive-digital-services/finland/) · [Suomeksi](https://jgmikael.github.io/proactive-digital-services/finland/?lang=fi) · [Workshop guide](docs/finland.md)
+
+The Finnish case runs in a separate in-memory browser session. Open `/finland/` during development. The production build adds a second standalone file at `dist/finland/index.html`. The existing development API serves the original three scenarios.
+
 A Finnish employer sends a Swedish resident to Norway. How many times should someone have to tell different authorities about the same assignment? This experiment registers it once, lets an authorised agent collect evidence, and shows what changes when the assignment lasts longer.
 
 **The customer defines the objectives and boundaries. The digital ecosystem takes care of the execution.**

@@ -1,0 +1,96 @@
+@prefix fi: <https://jgmikael.github.io/proactive-digital-services/vocab#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vc: <https://www.w3.org/2018/credentials#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+# Experimental terms scoped to the demonstration.
+fi:statementConcept a skos:Concept ; skos:prefLabel "Labour policy statement"@en, "Työvoimapoliittinen lausunto"@fi .
+fi:decisionConcept a skos:Concept ; skos:prefLabel "Benefit decision"@en, "Etuuspäätös"@fi .
+fi:LabourPolicyStatement skos:relatedMatch fi:statementConcept .
+fi:UnemploymentBenefitDecision skos:relatedMatch fi:decisionConcept .
+fi:assessment a owl:DatatypeProperty .
+fi:business a owl:DatatypeProperty .
+fi:change a owl:DatatypeProperty .
+fi:earned a owl:DatatypeProperty .
+fi:effective a owl:DatatypeProperty .
+fi:employer a owl:DatatypeProperty .
+fi:end a owl:DatatypeProperty .
+fi:next a owl:DatatypeProperty .
+fi:previous a owl:DatatypeProperty .
+fi:reason a owl:DatatypeProperty .
+fi:received a owl:DatatypeProperty .
+fi:registered a owl:DatatypeProperty .
+fi:result a owl:DatatypeProperty .
+fi:start a owl:DatatypeProperty .
+fi:study a owl:DatatypeProperty .
+fi:EmploymentRelationshipCredential a owl:Class .
+fi:EmploymentRelationshipCredentialShape a sh:NodeShape ; sh:targetClass fi:EmploymentRelationshipCredential ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:start) ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:employer) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:EmploymentTerminationCredential a owl:Class .
+fi:EmploymentTerminationCredentialShape a sh:NodeShape ; sh:targetClass fi:EmploymentTerminationCredential ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:end) ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:reason) ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:employer) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:IncomeAttestation a owl:Class .
+fi:IncomeAttestationShape a sh:NodeShape ; sh:targetClass fi:IncomeAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:earned) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:EmploymentHistoryAttestation a owl:Class .
+fi:EmploymentHistoryAttestationShape a sh:NodeShape ; sh:targetClass fi:EmploymentHistoryAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:previous) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:EducationAttestation a owl:Class .
+fi:EducationAttestationShape a sh:NodeShape ; sh:targetClass fi:EducationAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:study) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:HigherEducationAttestation a owl:Class .
+fi:HigherEducationAttestationShape a sh:NodeShape ; sh:targetClass fi:HigherEducationAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:study) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:StudyRightAttestation a owl:Class .
+fi:StudyRightAttestationShape a sh:NodeShape ; sh:targetClass fi:StudyRightAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] .
+fi:StudyAdmissionAttestation a owl:Class .
+fi:StudyAdmissionAttestationShape a sh:NodeShape ; sh:targetClass fi:StudyAdmissionAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:change) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:BusinessRegistrationAttestation a owl:Class .
+fi:BusinessRegistrationAttestationShape a sh:NodeShape ; sh:targetClass fi:BusinessRegistrationAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] .
+fi:EntrepreneurialActivityAttestation a owl:Class .
+fi:EntrepreneurialActivityAttestationShape a sh:NodeShape ; sh:targetClass fi:EntrepreneurialActivityAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:business) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:JobseekerRegistrationAttestation a owl:Class .
+fi:JobseekerRegistrationAttestationShape a sh:NodeShape ; sh:targetClass fi:JobseekerRegistrationAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:registered) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:LabourPolicyStatement a owl:Class .
+fi:LabourPolicyStatementShape a sh:NodeShape ; sh:targetClass fi:LabourPolicyStatement ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:assessment) ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:effective) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:BenefitApplicationReceipt a owl:Class .
+fi:BenefitApplicationReceiptShape a sh:NodeShape ; sh:targetClass fi:BenefitApplicationReceipt ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:received) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:UnemploymentBenefitDecision a owl:Class .
+fi:UnemploymentBenefitDecisionShape a sh:NodeShape ; sh:targetClass fi:UnemploymentBenefitDecision ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:result) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:EmploymentServicePlan a owl:Class .
+fi:EmploymentServicePlanShape a sh:NodeShape ; sh:targetClass fi:EmploymentServicePlan ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:next) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:TrainingParticipationAttestation a owl:Class .
+fi:TrainingParticipationAttestationShape a sh:NodeShape ; sh:targetClass fi:TrainingParticipationAttestation ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:study) ; sh:minCount 1 ; sh:datatype xsd:string ] .
+fi:NewEmploymentCredential a owl:Class .
+fi:NewEmploymentCredentialShape a sh:NodeShape ; sh:targetClass fi:NewEmploymentCredential ;
+  sh:property [ sh:path vc:credentialSubject ; sh:minCount 1 ] ;
+  sh:property [ sh:path (vc:credentialSubject fi:change) ; sh:minCount 1 ; sh:datatype xsd:string ] .

@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node test.ts",
-    "build": "tsc --noEmit && vite build",
+    "test": "node test.ts && node --test finland/model.test.js",
+    "build": "tsc --noEmit && vite build && vite build finland --config vite.config.ts --outDir ../dist/finland",
     "dev": "vite",
     "api": "node api.ts",
     "e2e": "playwright test",

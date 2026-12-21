@@ -90,3 +90,46 @@ test("landing and ecosystem accessibility", async ({ page }) => {
     ).toEqual([]);
   }
 });
+
+test("Finnish service journey, role boundaries and replay", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await page.getByRole("link", { name: /Finland ·/ }).click();
+  const click = async (a: string) => {
+    await page
+      .locator('[data-a="' + a + '"]')
+      .first()
+      .click();
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBeTruthy();
+  };
+  await page.selectOption("#profile", "2");
+  for (let i = 0; i < 5; i++) await click("act");
+  await click("tab2");
+  await expect(
+    page.getByText("Specialist needs details").first(),
+  ).toBeVisible();
+  for (let i = 0; i < 4; i++) await click("act");
+  await click("tab4");
+  const cards = page.locator("article");
+  const n = await cards.count();
+  expect(n).toBeGreaterThan(4);
+  await click("tab1");
+  await click("play");
+  await click("play");
+  await click("tab5");
+  await page.selectOption("#choice", "2");
+  await click("tab4");
+  await expect(cards).toHaveCount(n);
+  await page.selectOption("#role", "3");
+  await expect(page.locator('[data-a="tab4"]')).toHaveCount(0);
+  await page.selectOption("#role", "0");
+  await click("income2");
+  await click("act");
+  await click("revoke");
+  await expect(page.locator('[data-a="act"]')).toHaveCount(0);
+});

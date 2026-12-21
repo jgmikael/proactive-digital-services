@@ -350,6 +350,19 @@ function App({ seed }: { seed: State }) {
                 Proactive, continuously operating <em>digital services</em>
               </h1>
               <p>{intro}</p>
+              <p>
+                <a
+                  style={{ color: "#10304a", fontWeight: 700 }}
+                  href={
+                    "./finland/index.html?lang=" +
+                    (language === "Suomi" ? "fi" : "en")
+                  }
+                >
+                  {language === "Suomi"
+                    ? "Suomi · Työllisyys, työttömyys ja paluu työelämään →"
+                    : "Finland · Employment, unemployment and return to work →"}
+                </a>
+              </p>
               <button className="go" onClick={() => reset(1)}>
                 {citizen} <ArrowRight />
               </button>{" "}
